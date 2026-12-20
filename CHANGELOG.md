@@ -1,3 +1,7 @@
+# CGFP, 20 décembre 2026
+
+Branche main, base e807052. Mise à jour de confidentialite.html pour les téléchargements de données publiques de la version 3.7 soumise à validation. Précisions sur les taux de cotisations, la signature des grilles et le profil iCloud, maintien des indications 2.10. Relecture indépendante et contrôle de structure HTML. Vérifier la page GitHub Pages avant soumission.
+
 # Page CGFP, 13 septembre 2026
 
 Base : 30e2c87. Page de recherche avec lien direct App Store, exemples et icône actualisée. Les fonctionnalités présentées sont celles de la version publique 2.10 ; la confidentialité distingue les versions 3.x en test ou préparation.
