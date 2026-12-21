@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Retrouvez un article du Code général de la fonction publique par numéro, mot ou situation. CGFP est gratuite sur iPhone et iPad, même hors connexion.">
-  <title>CGFP : retrouvez votre article, même hors ligne</title>
+  <meta name="description" content="Consultez le Code général de la fonction publique, comparez les grilles indiciaires et estimez votre salaire net sur iPhone et iPad.">
+  <title>CGFP — Code, grilles indiciaires et salaire net</title>
+  <script src="nouveautes.js" defer></script>
   <link rel="canonical" href="https://stephanematthey.github.io/cgfp-direct/">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <header class="hero">
@@ -14,19 +15,25 @@
     <div class="hero-grid">
       <div>
         <p class="eyebrow">APPLICATION IPHONE + IPAD · GRATUITE</p>
-        <h1>Votre article.<br><span>À portée de main.</span></h1>
-        <p class="lead">Un numéro, un mot ou une situation : retrouvez les articles du Code général de la fonction publique, même sans connexion.</p>
+        <h1>Vos droits.<br><span>Votre salaire.</span></h1>
+        <p class="lead">Retrouvez un article du Code général de la fonction publique, consultez votre grille indiciaire et estimez votre salaire net.</p>
         <a class="button download" href="https://apps.apple.com/fr/app/cgfp/id6762562677">Télécharger sur l’App Store</a>
-        <p class="reassurance">iPhone et iPad · Sans compte · Sans publicité</p>
+        <p class="reassurance">Sans compte · Sans publicité</p>
       </div>
       <img src="app-icon.png" alt="Icône CGFP : un livre ouvert et une loupe">
     </div>
   </header>
   <main>
+    <section class="news" aria-labelledby="latest">
+      <p class="eyebrow">APP STORE FRANCE</p>
+      <h2 id="latest">Les nouveautés <span id="version"></span></h2>
+      <ul id="notes" hidden></ul>
+      <a href="https://apps.apple.com/fr/app/cgfp-code-fonction-publique/id6762562677">Voir la version disponible sur l’App Store ↗</a>
+    </section>
     <section class="steps" aria-label="Fonctions principales">
-      <article class="aqua"><b>01</b><h2>Rechercher</h2><p>Essayez « L133-2 », « congés » ou « décharge syndicale ». Les passages trouvés sont surlignés.</p></article>
-      <article class="coral"><b>02</b><h2>Comprendre</h2><p>Lisez le texte et son explication. Chaque article renvoie à sa source officielle sur Légifrance.</p></article>
-      <article class="blue"><b>03</b><h2>Retrouver</h2><p>Gardez vos articles en favoris pour la prochaine réunion. Le texte reste consultable sans réseau.</p></article>
+      <article class="aqua"><b>01</b><h2>Mon grade</h2><p>Cherchez votre métier dans les grilles de l’État, de la territoriale ou de l’hospitalière. Retrouvez les indices et la durée de chaque échelon.</p></article>
+      <article class="coral"><b>02</b><h2>Mon salaire</h2><p>Estimez votre net selon votre statut, votre temps de travail et vos primes. Comparez aussi plusieurs scénarios de retraite progressive.</p></article>
+      <article class="blue"><b>03</b><h2>Mes droits</h2><p>Tapez un numéro d’article ou un mot comme « télétravail ». Consultez le Code hors connexion et gardez vos articles en favoris.</p></article>
     </section>
     <section class="support">
       <p class="eyebrow">BESOIN D’AIDE ?</p>

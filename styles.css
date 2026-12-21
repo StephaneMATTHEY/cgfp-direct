@@ -7,3 +7,25 @@
 .reassurance{color:#e3e9f1;font-size:1rem;line-height:1.5}
 a:focus-visible{outline:3px solid #009ee0;outline-offset:5px}
 @media(max-width:720px){.hero-grid{gap:24px;padding-bottom:48px}.hero img{grid-row:auto;width:96px}.download{font-size:1rem}}
+.news{max-width:1180px;margin:auto;padding:44px 28px 54px}
+.news .eyebrow{color:#006581;margin-top:0}
+.news h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.04em;margin:8px 0 16px}
+.news a{color:#005d84;font-weight:650;line-height:1.55}
+#version:not(:empty){display:inline-block;background:#d3f4f3;color:#075b62;font-size:1rem;letter-spacing:0;border-radius:20px;padding:5px 12px;vertical-align:middle}
+#notes{max-width:78ch;line-height:1.55;padding-left:1.2em;margin-bottom:20px}
+#notes li{margin:8px 0}
+#notes li::marker{color:#007285}
+.news+.steps{margin-top:0}
+.hero-grid{padding-block:36px 64px}
+.hero h1{font-size:clamp(2rem,7vw,5.4rem)}
+@media(max-width:900px){.steps{grid-template-columns:1fr}.steps article{min-height:0;padding:26px}}
+@media(max-width:720px){
+  .hero nav{padding:22px 22px 16px 76px}
+  .hero img{position:absolute;left:22px;top:17px;width:44px}
+  .hero-grid{display:block;padding:18px 22px 32px}
+  .hero h1{font-size:clamp(2rem,11.3vw,4.2rem)}
+  .lead{font-size:1.06rem;margin:14px 0}
+  .download{margin-top:6px}
+  .reassurance{font-size:.92rem;margin-bottom:0}
+  .news{padding:28px 22px 36px}
+}
